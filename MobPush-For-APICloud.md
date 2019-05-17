@@ -1,4 +1,3 @@
-# MobPush-For-APICloud
 /*
 Title: mobPushPlus
 Description: MobPush 在 APICloud 平台的插件
